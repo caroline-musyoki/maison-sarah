@@ -1,0 +1,57 @@
+body {
+  background-color: #f5f5dc;
+  color: #333;
+  font-family: Lato, sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.6;
+  letter-spacing: 0.05rem;
+  text-align: left;
+}
+footer {
+  color: #333;
+}
+h1 {
+  color: #8b0000;
+  font-size: 3.6rem;
+  font-family:
+    playfair display,
+    serif;
+  letter-spacing: 0.05rem;
+  margin-bottom: 0.5em;
+  text-align: center;
+}
+.tagline {
+  color: #6b6257;
+  font-size: 1.2rem;
+  margin-bottom: 1em;
+  text-align: center;
+}
+.price {
+  font-size: 1.5rem;
+  color: #f5f5dc;
+  margin: 0.5rem 0;
+}
+h2 {
+  color: #0923e3;
+  font-family:
+    playfair display,
+    serif;
+  font-size: 2.4rem;
+  margin-bottom: 0.5em;
+  text-align: center;
+}
+nav a {
+  color: #6b6257;
+  text-decoration: none;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+.brand {
+  font-family: "Playfair Display", serif;
+  margin-top: 0;
+  font-size: medium;
+  font-weight: 700;
+}

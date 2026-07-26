@@ -40,7 +40,7 @@ h1 {
   margin: 0.5rem 0;
 }
 h2 {
-  color: #0923e3;
+  color: #8b0000;
   font-family:
     playfair display,
     serif;
@@ -55,7 +55,16 @@ h3 {
     serif;
   font-size: 2.4rem;
   margin-bottom: 0.5em;
-  text-align: center;
+  text-align: left;
+}
+h4 {
+  color: #0923e3;
+  font-family:
+    playfair display,
+    serif;
+  font-size: 2.4rem;
+  margin-bottom: 0.5em;
+  text-align: left;
 }
 nav a {
   color: #0923e3;
@@ -123,4 +132,100 @@ img {
   justify-content: center;
   align-items: center;
   flex-direction: column;
+}
+table {
+  border-collapse: collapse;
+  margin-left: auto;
+  margin-right: auto;
+  width: 80%;
+}
+th,
+td {
+  padding: 0.8rem 1.2rem;
+  text-align: left;
+  border: 1px solid #333;
+}
+th {
+  background-color: #f5f5dc;
+}
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+.field {
+  font-family: "Lato", sans-serif;
+  font-size: 1.6rem;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  width: 100%;
+  max-width: 40rem;
+}
+label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+.choice {
+  margin-bottom: 1.2rem;
+}
+.choice label {
+  display: inline;
+  font-weight: 400;
+}
+.field:focus {
+  outline: 3px solid #8b0000;
+}
+input:accent-color {
+  border-color: #8b0000;
+}
+:checked {
+  accent-color: #8b0000;
+}
+.btn {
+  background-color: #8b0000;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.8rem 1.6rem;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: #6b0000;
+}
+.label {
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  font-family: "Lato", sans-serif;
+  font-size: 1.6rem;
+  color: #6b0000;
+}
+h5 {
+  color: #8b0000;
+  font-family:
+    playfair display,
+    serif;
+  font-size: 2.4rem;
+  margin-bottom: 0.5em;
+  text-align: center;
+}
+h6 {
+  color: #8b0000;
+  font-family: "playfair display", serif;
+  font-size: 2.4rem;
+  margin-bottom: 0.5em;
+  text-align: left;
+}
+h7 {
+  color: #8b0000;
+  font-family: "playfair display", serif;
+  font-size: 2.4rem;
+  margin-bottom: 0.5em;
+  text-align: left;
+}
+h8 {
+  color: #8b0000;
+  font-family: "playfair display", serif;
+  font-size: 2.4rem;
+  margin-bottom: 0.5em;
+  text-align: left;
 }

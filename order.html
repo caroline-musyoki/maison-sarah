@@ -24,8 +24,58 @@
       </ul>
     </nav>
     <main>
-      <p>Pre-Order Form Coming Soon!</p>
+      <label for="customer-name">Name:</label>
+      <input
+        type="text"
+        id="customer-name"
+        name="customer-name"
+        required
+        placeholder="Sarah Example"
+      />
+
+      <label for="customer-email">Email:</label>
+      <input
+        type="email"
+        id="customer-email"
+        name="customer-email"
+        required
+        placeholder="sarah@example.com"
+      />
+      <option value="Saturday, Sunday"></option>
+      <input
+        type="radio"
+        id="day-saturday"
+        name="pickup-day"
+        value="saturday"
+        checked
+      />
+      <label for="day-saturday">Saturday</label>
+      <input type="radio" id="day-sunday" name="pickup-day" value="sunday" />
+      <label for="day-sunday">Sunday</label>
+      <label for="pickup-time">Pickup Time:</label>
+      <input
+        type="time"
+        id="pickup-time"
+        name="pickup-time"
+        required
+        placeholder="Select a time"
+      />
+      <label for="pickup-time">Pickup Time:</label>
+      <select id="pickup-time" name="pickup-time" required>
+        <option value="7:00-11:00">Morning</option>
+        <option value="12:00-16:00">Afternoon</option>
+      </select>
+      <label for="special-requests">Notes:</label>
+      <textarea
+        id="special-requests"
+        name="special-requests"
+        rows="4"
+        placeholder="Any specific requirements?"
+      ></textarea>
+      <div></div>
+        <input type="hidden" name="action" value="place_order" />
+        <button type="submit">Place Order</button>
+      </div>
     </main>
-    <footer>back to <a href="index.html">home</a></footer>
   </body>
 </html>
